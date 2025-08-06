@@ -1,0 +1,77 @@
+[
+  {
+    "ContainingType": "Serilog_Asp.net_Core_8._0.Controllers.UserController",
+    "Method": "GetUserAge",
+    "RelativePath": "api/User/GetUserAge",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dob",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetYourAge"
+  },
+  {
+    "ContainingType": "Serilog_Asp.net_Core_8._0.Controllers.UserController",
+    "Method": "GetUserAge2",
+    "RelativePath": "api/User/GetUserAge2",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dob",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetYourAgeSecond"
+  },
+  {
+    "ContainingType": "Serilog_Asp.net_Core_8._0.Controllers.WeatherForecastController",
+    "Method": "GetForcastInfo",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Serilog_Asp.net_Core_8._0.WeatherForecast, Serilog_Asp.net_Core_8.0, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecastInfo"
+  }
+]
